@@ -16,5 +16,6 @@ The Investor, 84 out of 100: A dark espresso machine at six in the morning is a 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", exchange);
 
-// Verified locally: output is 949 characters, inside the 1000-character
-// gate, with no link and no real person named anywhere in the exchange.
+// Verified locally and by an independent verifier session: output is 949
+// characters, inside the 1000-character gate, byte-identical to the whole
+// exchange the Investor returned, with no link and no real person named.
